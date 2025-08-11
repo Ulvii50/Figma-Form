@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    text-decoration: none;
+    list-style: none;
+    /* border: 1px solid red; */
+    /* overflow: hidden; */
+    color: white;
+
+}
+
+
+body {
+    background-color: #191A1C;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    padding: 20px;
+
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    height: calc(100vh - 40px);
+    gap: 20px;
+
+
+}
+
+.left {
+    width: 100%;
+}
+
+.right {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.left img {
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+
+
+p {
+    margin: 10px 0;
+    color: rgb(201, 191, 191);
+}
+
+#gmail-btn {
+    width: 100%;
+    padding: 12px;
+    background: var(--Main-Dark_200, #2D2E30);
+    color: white;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+hr {
+    width: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.or {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: rgb(201, 191, 191);
+    margin: 10px 0;
+
+}
+
+
+input {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    color: white;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    outline: none;
+    margin: 5px 0;
+}
+
+.form-group {
+    display: flex;
+    gap: 10px;
+}
+
+#register-btn {
+    width: 100%;
+    padding: 12px;
+    background: var(--Main-Dark_200, #5367FE);
+    color: white;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+}
+
+#login-link {
+    color: rgb(107, 107, 198);
+    margin: 0 5px;
+}
